@@ -61,6 +61,7 @@ El GND del Nano debe ir unido al negativo común de la fuente.
 ```
 firmware/alarma_voz_portillon_v3.10/   Sketch de Arduino
 hardware/gerber/                       Gerber y taladros de la placa base v3.7 (una cara)
+monitor/                               Servicio para Raspberry Pi: log con hora real y MQTT
 ```
 
 ## Compilar y cargar
